@@ -6,7 +6,6 @@ Professor: Giancarlo Andrade Machado
 **Grupo:**
 - Maria Luiza Ricardo Fernandes
 - Marcos Vinicius Nunes Moreira
-- Mariana Cardoso Honorato
 - Paulo Vinícius Sousa Lima
 
 ---
